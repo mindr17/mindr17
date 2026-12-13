@@ -1,4 +1,4 @@
-**Proptech, Eventtech**.
+**PropTech, EventTech**.
 
 I offer:
 - Web development, SEO, CRM, leadgen.
